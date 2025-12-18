@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_blue">#3F51B5</color>
+    <color name="primary_dark_blue">#303F9F</color>
+    <color name="accent_orange">#FF9800</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="light_gray">#EEEEEE</color>
+    <color name="dark_gray">#666666</color>
+
+    <color name="color_completed">#C8E6C9</color> <color name="color_overdue">#FBCBCB</color>    <color name="color_urgent">#FFF0E1</color>     <color name="heatmap_safe">#B2DFDB</color>       <color name="heatmap_low">#FFCC80</color>        <color name="heatmap_med">#FFA726</color>        <color name="heatmap_high">#E57373</color>       <color name="heatmap_critical">#D32F2F</color>   </resources>

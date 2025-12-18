@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">a430project</string>
+    <string name="add_task_button">Add New Task</string>
+    <string name="sample_task_title">Sample Task Title</string>
+    <string name="priority_low_default">LOW</string>
+    <string name="default_task_title">My Task Title</string>
+    <string name="priority_high">HIGH</string>
+    <string name="priority_medium">MED</string>
+    <string name="no_date_set">No date set</string>
+        <string-array name="priority_options">
+            <item>1 - High Priority</item>
+            <item>2 - Medium Priority</item>
+            <item>3 - Low Priority</item>
+        </string-array>
+</resources>
